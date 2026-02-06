@@ -96,6 +96,14 @@
       animation: pop 0.4s ease;
     }
 
+    .yay.full {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 0;
+      min-height: 260px;
+    }
+
     .note {
       margin-top: 26px;
       font-size: 0.95rem;
@@ -303,7 +311,8 @@
     }
 
     yesBtn.addEventListener("click", () => {
-      yay.style.display = "block";
+      buttonArea.style.display = "none";
+      yay.classList.add("full");
       yesBtn.disabled = true;
       noBtn.style.display = "none";
       note.style.display = "none";
